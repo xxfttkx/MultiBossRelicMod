@@ -1,0 +1,9 @@
+{
+  "modid": "MultiBossRelicMod",
+  "name": "MultiBossRelic",
+  "author_list": ["lauirf"],
+  "description": "MultiBossRelicMod.\n⚠️ UI limitation:\nIf a boss relic triggers an additional selection screen (e.g. card choice),\nthe boss relic selection screen may close and cannot be reopened.\nThis is due to how the base game handles screen transitions.",
+  "version": "0.1.0",
+  "sts_version": "12-18-2022",
+  "mts_version": "3.6.3"
+}
